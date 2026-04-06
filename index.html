@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pandastyn Digital | Transformamos tu visión</title>
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Pandastyn.</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Estructura base de secciones -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Estrategias Digitales que <br><span class="highlight">Impulsan tu Negocio</span></h1>
+                <p>Somos Pandastyn, tu agencia creativa especializada en hacer crecer tu marca en el mundo digital
+                    mediante diseño premium y desarrollo de vanguardia.</p>
+                <a href="#servicios" class="btn-primary">Descubre cómo</a>
+            </div>
+        </section>
+
+        <section id="servicios" class="servicios-section">
+            <h2>Nuestros Servicios</h2>
+            <p class="section-subtitle">Soluciones integrales para la era digital.</p>
+            <div class="grid-servicios">
+                <div class="card-servicio">
+                    <div class="icono">💻</div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Sitios web ultrarrápidos, interactivos y con un diseño premium que cautivan a tus clientes.</p>
+                </div>
+                <div class="card-servicio">
+                    <div class="icono">🚀</div>
+                    <h3>Marketing Digital</h3>
+                    <p>Estrategias probadas para aumentar tus ventas y conectar con tu audiencia ideal.</p>
+                </div>
+                <div class="card-servicio">
+                    <div class="icono">📈</div>
+                    <h3>SEO Avanzado</h3>
+                    <p>Posicionamos tu marca en los primeros resultados de búsqueda orgánicos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto-section">
+            <div class="contacto-container">
+                <h2>¿Listo para empezar?</h2>
+                <p class="section-subtitle">Déjanos tus datos y nuestro equipo se comunicará contigo.</p>
+
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez">
+                        <span class="error-text" id="error-nombre">Por favor, ingresa tu nombre</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+                        <span class="error-text" id="error-email">Ingresa un correo electrónico válido</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Tu Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5"
+                            placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary w-100">Enviar Mensaje</button>
+                    <div id="form-success" class="form-success">¡Mensaje enviado con éxito! Te contactaremos pronto.
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Pandastyn.</div>
+            <p>Agencia Digital Moderna</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+                <a href="https://github.com/pedrorrivasp-ship-it/Agencia-Digital-Pandastyn-Digital-Solutions"
+                    target="_blank">GitHub</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pandastyn Digital. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="JS/main.js"></script>
+</body>
+
+</html>
